@@ -52,27 +52,6 @@ I enjoy building reliable data workflows and practical backend solutions that tu
 
 </div>
 
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=RajivP18&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajivP18&layout=compact&hide_border=true&theme=tokyonight" height="170" />
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RajivP18&theme=tokyo-night&hide_border=true" width="95%" alt="GitHub contribution activity" />
-
-</div>
-
----
-
 ## 💼 Experience
 
 ### 🟦 Data Engineer Intern — Health Catalyst
