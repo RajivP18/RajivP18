@@ -1,144 +1,24 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/RajivP18/RajivP18/main/assets/profile-banner.svg" width="100%" alt="Rajiv Pillalamarri — Data Engineer and Software Developer" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Rajiv Pillalamarri, Data engineer and software developer"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: Now: Interested in data engineering and backend roles; Jan–Apr 2026: Data Engineer Intern at Health Catalyst: Databricks ETL, HL7; Feb–Dec 2025: Administrative Assistant at OXAGON Technical Services; Apr–Jun 2023: Junior Engineer at Phoenix Global: machine learning; 2020–2024: B.Tech in Computer Science, GITAM University"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, Java, Spark, Databricks, Snowflake, MySQL, Oracle SQL, SQL Server, Spring, Django, JavaScript, Git, GitHub, VS Code, Jupyter, Colab"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Most used languages"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><img src="profile/cards/contributions-light.svg" width="100%" alt="Contributions over the past year"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
 
-<br>
+<a href="https://github.com/RajivP18/MediCon_ICU_Resource_Allocation"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="MediCon: ICU resource allocation with patient prioritisation, monitoring and charts."></picture></a>
+<a href="https://github.com/RajivP18/retail_data_warehouse_databricks"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="Retail Data Warehouse: Retail warehouse workflows with Databricks, Spark and Delta tables."></picture></a>
 
-<a href="https://www.linkedin.com/in/sri-datta-naga-rajiv-pillalamarri-4b9858246/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/RajivP18"><img src="https://img.shields.io/badge/GitHub-RajivP18-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="mailto:rajivpillalamarri@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/RajivP18/Secure_User_Management_SpringBoot"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Secure User Management: User management backend built to practise Spring Boot development."></picture></a>
+<a href="https://github.com/RajivP18/Gradient-generator-using-HTML-CSS-JS"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Gradient Generator: Build CSS gradients with a live preview and reusable CSS output."></picture></a>
 
-</div>
-
----
-
-## 👋 About Me
-
-I'm a **Data Engineer and Software Developer** with a Computer Science background and hands-on experience in **ETL pipelines, data migration, backend systems, and modern data platforms**.
-
-My recent experience includes building data migration workflows with **Databricks**, transforming and validating client datasets, working with **Snowflake and Apache Spark**, and processing healthcare data using **HL7 messaging standards**.
-
-I enjoy building reliable data workflows and practical backend solutions that turn business requirements into usable systems.
-
----
-
-## 🧰 Tech Stack
-
-<div align="center">
-
-### 💻 Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,mysql" height="52" />
-
-### ⚙️ Data Engineering & Platforms
-
-<img src="https://skillicons.dev/icons?i=apache_spark" height="52" />
-<img src="https://cdn.simpleicons.org/databricks/FF3621" height="52" />
-<img src="https://cdn.simpleicons.org/snowflake/29B5E8" height="52" />
-
-`PySpark` `Spark SQL` `ETL Pipelines` `Data Migration` `Data Validation` `Data Transformation` `JSON` `Delta Tables` `Flat Files`
-
-### 🚀 Backend & Development
-
-<img src="https://skillicons.dev/icons?i=spring,django" height="52" />
-
-### 🗄️ Databases & Tools
-
-`Oracle SQL` `SQL Server` `MySQL` `Git` `GitHub` `VS Code` `Jupyter Notebook` `Google Colab`
-
-### 🏥 Healthcare Data
-
-`HL7 Messaging` `Healthcare Terminologies`
+<a href="https://github.com/RajivP18"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="32%" alt="GitHub"></picture></a>
+<a href="https://www.linkedin.com/in/sri-datta-naga-rajiv-pillalamarri-4b9858246/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="32%" alt="LinkedIn"></picture></a>
+<a href="mailto:rajivpillalamarri@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="32%" alt="Email"></picture></a>
 
 </div>
-
-## 💼 Experience
-
-### 🟦 Data Engineer Intern — Health Catalyst
-**Jan 2026 – Apr 2026**
-
-- Developed ETL pipelines and data migration workflows using Databricks.
-- Worked on migration from DOS to IGNITE.
-- Transformed and validated client datasets according to business requirements.
-- Collaborated with cross-functional teams to deliver accurate data solutions.
-- Processed healthcare data using HL7 messaging standards.
-
-### 🟪 Administrative Assistant — OXAGON Technical Services
-**Feb 2025 – Dec 2025**
-
-- Maintained administrative records and company documentation.
-- Updated employee and business data using spreadsheets and internal systems.
-- Assisted departments with record management and documentation.
-
-### 🟩 Junior Engineer — Phoenix Global
-**Apr 2023 – Jun 2023**
-
-- Worked on machine-learning projects and model evaluation.
-
----
-
-## 🌟 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏥 MediCon — ICU Resource Allocation
-
-Intelligent ICU resource allocation system designed to improve hospital bed utilization through patient prioritization, allocation logic, monitoring workflows, and visualization.
-
-**Tech:** Python · SQL · Data Engineering
-
-<a href="https://github.com/RajivP18/MediCon_ICU_Resource_Allocation"><img src="https://img.shields.io/badge/View%20Project-6C5CE7?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🏢 Retail Data Warehouse
-
-Data engineering project focused on retail data warehouse workflows using Databricks, Spark and modern data-processing patterns.
-
-**Tech:** Databricks · Apache Spark · PySpark · SQL · Delta Tables
-
-<a href="https://github.com/RajivP18/retail_data_warehouse_databricks"><img src="https://img.shields.io/badge/View%20Project-0984E3?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔐 Secure User Management
-
-Backend-oriented application demonstrating user-management and Spring Boot development.
-
-**Tech:** Java · Spring Boot · SQL
-
-<a href="https://github.com/RajivP18/Secure_User_Management_SpringBoot"><img src="https://img.shields.io/badge/View%20Project-00B894?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🎨 Gradient Color Generator
-
-Web application for creating CSS gradients with a real-time preview and reusable CSS output.
-
-**Tech:** HTML · CSS · JavaScript
-
-<a href="https://github.com/RajivP18/Gradient-generator-using-HTML-CSS-JS"><img src="https://img.shields.io/badge/View%20Project-FD79A8?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-</td>
-</tr>
-</table>
-
----
-
-## 🎓 Education
-
-**GITAM University**  
-B.Tech in Computer Science · **2020–2024**  
-CGPA: **7.16**
-
----
 
 ## 📜 Certifications & Credentials
 
@@ -165,29 +45,8 @@ CGPA: **7.16**
 
 > 🔗 **All credentials above link directly to their official verification pages.**
 
----
-
-## 🎯 Career Focus
-
 <div align="center">
 
-**Data Engineering**  ·  **Backend Development**  ·  **Software Engineering**  ·  **ETL**  ·  **Data Migration**  ·  **Modern Data Platforms**
-
-</div>
-
-I'm interested in opportunities where I can contribute to data-driven products, scalable backend systems, and modern data engineering workflows.
-
----
-
-<div align="center">
-
-## 🤝 Let's Connect
-
-<a href="https://www.linkedin.com/in/sri-datta-naga-rajiv-pillalamarri-4b9858246/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:rajivpillalamarri@gmail.com"><img src="https://img.shields.io/badge/Email-rajivpillalamarri%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<br><br>
-
-⭐ **Thanks for visiting my profile!**
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Thanks for stopping by"></picture>
 
 </div>

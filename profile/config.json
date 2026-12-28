@@ -1,0 +1,30 @@
+{
+  "username": "RajivP18",
+  "name": "Rajiv Pillalamarri",
+  "role": "Data engineer and software developer",
+  "location": "",
+  "portrait": "portrait.jpg",
+  "about": [
+    ["Now", "Interested in data engineering and backend roles"],
+    ["Jan–Apr 2026", "Data Engineer Intern at Health Catalyst: Databricks ETL, HL7"],
+    ["Feb–Dec 2025", "Administrative Assistant at OXAGON Technical Services"],
+    ["Apr–Jun 2023", "Junior Engineer at Phoenix Global: machine learning"],
+    ["2020–2024", "B.Tech in Computer Science, GITAM University"]
+  ],
+  "stack": [["Python","python"],["Java","openjdk"],["Spark","apachespark"],["Databricks","databricks"],
+    ["Snowflake","snowflake"],["MySQL","mysql"],["Oracle SQL","oracle"],["SQL Server","microsoftsqlserver"],
+    ["Spring","spring"],["Django","django"],["JavaScript","javascript"],["Git","git"],
+    ["GitHub","github"],["VS Code","visualstudiocode"],["Jupyter","jupyter"],["Colab","googlecolab"]],
+  "projects": [
+    {"repo":"MediCon_ICU_Resource_Allocation","name":"MediCon","text":"ICU resource allocation with patient prioritisation, monitoring and charts.","language":"Python"},
+    {"repo":"retail_data_warehouse_databricks","name":"Retail Data Warehouse","text":"Retail warehouse workflows with Databricks, Spark and Delta tables.","language":"PySpark"},
+    {"repo":"Secure_User_Management_SpringBoot","name":"Secure User Management","text":"User management backend built to practise Spring Boot development.","language":"Java"},
+    {"repo":"Gradient-generator-using-HTML-CSS-JS","name":"Gradient Generator","text":"Build CSS gradients with a live preview and reusable CSS output.","language":"JavaScript"}
+  ],
+  "links": [
+    ["GitHub","github","https://github.com/RajivP18"],
+    ["LinkedIn","linkedin","https://www.linkedin.com/in/sri-datta-naga-rajiv-pillalamarri-4b9858246/"],
+    ["Email","gmail","mailto:rajivpillalamarri@gmail.com"]
+  ],
+  "footer": "Thanks for stopping by"
+}
